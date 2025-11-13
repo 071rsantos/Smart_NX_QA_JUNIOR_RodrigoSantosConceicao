@@ -1,0 +1,23 @@
+{
+    "newEmployee": {
+      "firstName": "Rodrigo",
+      "lastName": "Santos",
+      "employeeId": "70077"
+    },
+    "existingEmployee": {
+      "firstName": "Nam",
+      "lastName": "Hoang",
+      "employeeId": "0383"
+    },
+    "existingEmployeeT": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "employeeId": "0420"
+    },
+    "unexistingEmployee": {
+      "firstName": "Everton",
+      "lastName": "Ribeiro",
+      "employeeId": "9999"
+    }
+
+}
