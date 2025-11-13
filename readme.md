@@ -99,23 +99,42 @@ Os dados utilizados nos testes são gerenciados através de arquivos JSON na pas
 - **`employees.json`**: Contém dados de funcionários para testes de cadastro, busca e exclusão.
 - **`side_bar_components.json`**: Lista os nomes dos componentes do menu lateral para validações de busca e validação.
 
-# Desafio de Gherkin
+# 🧩 Desafio de Gherkin
 
-## O desafio para testar minhas habilidades com Gherkin está disponivel no diretório 'desafio_gherkin', nele foi desenvolvido a criação de cenários baseado nas seguintes instruções:
-### - Título: Gravação e Envio de Áudio pelo Operador na Tela de Atendimento
-### - Descrição:
-   #### - Como operador da Smart Nx, desejo gravar e enviar áudios diretamente pela tela de atendimento, no formato compatível com o WhatsApp, para melhorar a comunicação com o cliente e garantir uma experiência fluida e satisfatória.
+## 📂 Estrutura do desafio
+O desafio para testar as habilidades com **Gherkin** está disponível no diretório **`desafio_gherkin`**, composto por **dois arquivos**:  
+- `desafio_gherkin.txt`  
+- `desafio_gherkin.feature`  
 
-## Critérios de aceitação:
-1. Gravação do Áudio
-- O operador deve visualizar um botão de gravação com o ícone de
-microfone na tela de atendimento.
+Neles foi desenvolvida a **criação de cenários de teste** com base nas instruções abaixo.
+
+---
+
+## 📝 História de Usuário
+
+**Título:** Gravação e Envio de Áudio pelo Operador na Tela de Atendimento  
+
+**Descrição:**  
+> Como operador da Smart Nx, desejo gravar e enviar áudios diretamente pela tela de atendimento, no formato compatível com o WhatsApp, para melhorar a comunicação com o cliente e garantir uma experiência fluida e satisfatória.
+
+---
+
+## ✅ Critérios de Aceitação
+
+### **1. Gravação do Áudio**
+- O operador deve visualizar um **botão de gravação** com o ícone de **microfone** na tela de atendimento.  
 - Ao clicar no botão de gravação, o sistema deve:
-○ Solicitar permissão para acessar o microfone, caso ainda não tenha sido
-concedida.
-○ Iniciar a gravação e exibir um indicador de tempo decorrido.
+  - Solicitar **permissão para acessar o microfone**, caso ainda não tenha sido concedida.  
+  - Iniciar a gravação e exibir um **indicador de tempo decorrido**.
 
-1. Pré-visualização e Ações
+---
+
+### **2. Pré-visualização e Ações**
 - Após finalizar a gravação, o operador deve poder:
-- Ouvir o áudio gravado (pré-visualização).
-- Escolher entre enviar, regravar ou cancelar o áudio.
+  - **Ouvir o áudio gravado** (pré-visualização).  
+  - **Escolher entre enviar, regravar ou cancelar** o áudio.
+
+---
+
+### 💡 Observação
+Os cenários de teste foram escritos seguindo o **padrão Gherkin (.feature)**, garantindo legibilidade e padronização para futura automação em frameworks como **Cucumber**.
