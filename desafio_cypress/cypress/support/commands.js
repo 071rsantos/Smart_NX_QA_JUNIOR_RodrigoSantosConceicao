@@ -14,7 +14,7 @@ Cypress.Commands.add("login", (userType) => {
   });
 });
 
-Cypress.Commands.add("share", (componentKey) => {
+Cypress.Commands.add("search", (componentKey) => {
   cy.fixture("side_bar_components").then((components) => {
     const componentName = components.sidebar[componentKey];
 

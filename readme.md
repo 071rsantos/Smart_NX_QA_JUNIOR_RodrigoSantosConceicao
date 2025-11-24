@@ -85,7 +85,7 @@ A suíte de testes cobre as seguintes funcionalidades e cenários:
 Para promover o reuso de código e a legibilidade dos testes, foram criados os seguintes comandos customizados em `cypress/support/commands.js`:
 
 - `cy.login(userType)`: Realiza o processo de login utilizando um tipo de usuário (`validUser` ou `invalidUser`) definido no arquivo de fixtures.
-- `cy.share(componentKey)`: Pesquisa por um componente específico no menu lateral.
+- `cy.search(componentKey)`: Pesquisa por um componente específico no menu lateral.
 - `cy.listComponent(componentKey)`: Valida se todos os componentes do menu lateral são exibidos.
 - `cy.addEmployee(employeeType)`: Preenche e submete o formulário de adição de funcionário.
 - `cy.searchEmployeeById(employeeType, shouldExist)`: Realiza a busca de um funcionário pelo seu ID.

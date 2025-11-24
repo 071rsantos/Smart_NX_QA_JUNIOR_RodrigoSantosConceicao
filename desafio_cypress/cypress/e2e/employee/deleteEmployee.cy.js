@@ -4,7 +4,7 @@ describe("Cenario: Excluir funcionarios", () => {
         // Login e navegação para o módulo PIM antes de cada teste
         cy.visit("/web/index.php/auth/login")
         cy.login("validUser")
-        cy.share("PIM")
+        cy.search("PIM")
         cy.get('ul.oxd-main-menu').find('li').should('have.length', 1).should('have.text', 'PIM').click()
     })
 
